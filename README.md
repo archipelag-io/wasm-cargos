@@ -1,4 +1,9 @@
-# WASM Cargos
+<a href="https://archipelag.io/cargo/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
+    <img src=".github/assets/banner-light.png" alt="Archipelag.io banner: small tools, named by their hash.">
+  </picture>
+</a>
 
 The compiled WASM Cargos of [Archipelag.io](https://archipelag.io), a network of independently run Islands that share compute. Islands download the files from here.
 
