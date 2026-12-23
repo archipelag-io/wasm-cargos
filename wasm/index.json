@@ -1,0 +1,164 @@
+{
+  "modules": [
+    {
+      "slug": "wasm-base64",
+      "name": "Base64 (WASM)",
+      "description": "Encode and decode Base64 strings",
+      "path": "/wasm/base64/271df1ff4de52595eb1c3bdbd02ebeab6c2ac7e525937256546c353a19b4898a.wasm",
+      "sha256": "271df1ff4de52595eb1c3bdbd02ebeab6c2ac7e525937256546c353a19b4898a",
+      "size": 134400
+    },
+    {
+      "slug": "wasm-compress",
+      "name": "Compress (WASM)",
+      "description": "Compress and decompress text with gzip",
+      "path": "/wasm/compress/77b3a18186bf9a8f03d1aafbe1e579b8befaf8352e8b1f08f54753407141c050.wasm",
+      "sha256": "77b3a18186bf9a8f03d1aafbe1e579b8befaf8352e8b1f08f54753407141c050",
+      "size": 212956
+    },
+    {
+      "slug": "wasm-cron",
+      "name": "Cron Parser (WASM)",
+      "description": "Check cron expressions and list their next run times",
+      "path": "/wasm/cron/15c132d0d79a2dbc25e2ce9baa196a66f05b6575739275526b38e8d8b26e1c91.wasm",
+      "sha256": "15c132d0d79a2dbc25e2ce9baa196a66f05b6575739275526b38e8d8b26e1c91",
+      "size": 232343
+    },
+    {
+      "slug": "wasm-csv",
+      "name": "CSV Parser (WASM)",
+      "description": "Parse and transform CSV data",
+      "path": "/wasm/csv/ea102779eadfd44bef86d147b8cf82a73c1decea32c632fc43b6f55e43fe7db4.wasm",
+      "sha256": "ea102779eadfd44bef86d147b8cf82a73c1decea32c632fc43b6f55e43fe7db4",
+      "size": 244132
+    },
+    {
+      "slug": "wasm-diff",
+      "name": "Text Diff (WASM)",
+      "description": "Compute unified diffs between texts",
+      "path": "/wasm/diff/d2bd4b666025fc41db9db3a9b88b29a2379c918a31afb219fb0b8a04fd2aa811.wasm",
+      "sha256": "d2bd4b666025fc41db9db3a9b88b29a2379c918a31afb219fb0b8a04fd2aa811",
+      "size": 165105
+    },
+    {
+      "slug": "wasm-hash",
+      "name": "Hash (WASM)",
+      "description": "Compute cryptographic hashes (SHA256, SHA512, MD5, BLAKE3)",
+      "path": "/wasm/hash/23118e56f29d99efebf9fa33a288ce592da2b69917a7efdf029ae5dbb60b52aa.wasm",
+      "sha256": "23118e56f29d99efebf9fa33a288ce592da2b69917a7efdf029ae5dbb60b52aa",
+      "size": 169980
+    },
+    {
+      "slug": "wasm-json",
+      "name": "JSON Transform (WASM)",
+      "description": "Extract, filter, sort and reshape JSON data",
+      "path": "/wasm/json/0185b663baf8e232c06268f896afc9326ac1715ab48bdc65e8af45b031927a16.wasm",
+      "sha256": "0185b663baf8e232c06268f896afc9326ac1715ab48bdc65e8af45b031927a16",
+      "size": 191746
+    },
+    {
+      "slug": "wasm-jwt",
+      "name": "JWT (WASM)",
+      "description": "Decode JWT tokens. The signature is not verified",
+      "path": "/wasm/jwt/fe8ca1b2cb8562750c6117da13975c7c75151c1d0aa123ddeb9a7da21bcbc7b7.wasm",
+      "sha256": "fe8ca1b2cb8562750c6117da13975c7c75151c1d0aa123ddeb9a7da21bcbc7b7",
+      "size": 152056
+    },
+    {
+      "slug": "wasm-markdown",
+      "name": "Markdown Render (WASM)",
+      "description": "Render Markdown to HTML",
+      "path": "/wasm/markdown/1f35c9e7469e704f64db8160dc6d0bfed25da2ae2b22648e60dac542f3791ce4.wasm",
+      "sha256": "1f35c9e7469e704f64db8160dc6d0bfed25da2ae2b22648e60dac542f3791ce4",
+      "size": 345803
+    },
+    {
+      "slug": "wasm-markdown-toc",
+      "name": "Markdown TOC (WASM)",
+      "description": "Generate table of contents from Markdown headings",
+      "path": "/wasm/markdown-toc/14dda6df0c814eeb8904a5f1c2209a636d9360d87cd8e526a936074b9e122c90.wasm",
+      "sha256": "14dda6df0c814eeb8904a5f1c2209a636d9360d87cd8e526a936074b9e122c90",
+      "size": 348996
+    },
+    {
+      "slug": "wasm-minify",
+      "name": "Minify (WASM)",
+      "description": "Minify HTML, CSS, and JavaScript",
+      "path": "/wasm/minify/11682071a42dcd1f05a3e9fd7b4337814631a22eeeb4396a765beb5413f01f04.wasm",
+      "sha256": "11682071a42dcd1f05a3e9fd7b4337814631a22eeeb4396a765beb5413f01f04",
+      "size": 9816371
+    },
+    {
+      "slug": "wasm-qrcode",
+      "name": "QR Code (WASM)",
+      "description": "Generate QR codes as SVG or PNG",
+      "path": "/wasm/qrcode/4e2a022ff3d7391b1cbda286a0cf4fc6708b24f9d39ea7b98f3d6bb5135fad3f.wasm",
+      "sha256": "4e2a022ff3d7391b1cbda286a0cf4fc6708b24f9d39ea7b98f3d6bb5135fad3f",
+      "size": 289027
+    },
+    {
+      "slug": "wasm-regex",
+      "name": "Regex (WASM)",
+      "description": "Test, match, and replace with regular expressions",
+      "path": "/wasm/regex/94986ab7a64242a516a48c58276d84565525e5a86a573325fe2d412dbc37606e.wasm",
+      "sha256": "94986ab7a64242a516a48c58276d84565525e5a86a573325fe2d412dbc37606e",
+      "size": 1156938
+    },
+    {
+      "slug": "wasm-sanitize",
+      "name": "HTML Sanitize (WASM)",
+      "description": "Sanitize HTML to prevent XSS attacks",
+      "path": "/wasm/sanitize/8fad25b2aa3a3b265189d9a2e67d318ea9d9c5d7903aa2976e7457fc6d6cccec.wasm",
+      "sha256": "8fad25b2aa3a3b265189d9a2e67d318ea9d9c5d7903aa2976e7457fc6d6cccec",
+      "size": 1022289
+    },
+    {
+      "slug": "wasm-semver",
+      "name": "Semver (WASM)",
+      "description": "Parse, compare, match and sort semantic versions",
+      "path": "/wasm/semver/d0a99bfa4715d6115ee4c568fb717e4c42d949c213ed2e625f16261f1e6bbf27.wasm",
+      "sha256": "d0a99bfa4715d6115ee4c568fb717e4c42d949c213ed2e625f16261f1e6bbf27",
+      "size": 168846
+    },
+    {
+      "slug": "wasm-slug",
+      "name": "Slug (WASM)",
+      "description": "Generate URL-safe slugs from text",
+      "path": "/wasm/slug/ee222352f76637b2ed80e6982c8c8f6a33019db54d288c3be3a0c59d0228d032.wasm",
+      "sha256": "ee222352f76637b2ed80e6982c8c8f6a33019db54d288c3be3a0c59d0228d032",
+      "size": 603372
+    },
+    {
+      "slug": "wasm-toml",
+      "name": "TOML Parser (WASM)",
+      "description": "Convert TOML to JSON and back",
+      "path": "/wasm/toml/40a503e55054b89927c45e0d8524412515ad641e9fe4cbfb70c72bbaa826eb0d.wasm",
+      "sha256": "40a503e55054b89927c45e0d8524412515ad641e9fe4cbfb70c72bbaa826eb0d",
+      "size": 416824
+    },
+    {
+      "slug": "wasm-url",
+      "name": "URL Parser (WASM)",
+      "description": "Parse, build, join and normalize URLs",
+      "path": "/wasm/url/b7b289b234496ce7887c56b595dd6234d986cc79a09809c395e0f0328d8e345f.wasm",
+      "sha256": "b7b289b234496ce7887c56b595dd6234d986cc79a09809c395e0f0328d8e345f",
+      "size": 397314
+    },
+    {
+      "slug": "wasm-uuid",
+      "name": "UUID (WASM)",
+      "description": "Generate UUIDs (v4 and v7)",
+      "path": "/wasm/uuid/94b16883cda208ca3958436e61d0e9ec0c3bb0f59d031b2b1c3bb96b58256075.wasm",
+      "sha256": "94b16883cda208ca3958436e61d0e9ec0c3bb0f59d031b2b1c3bb96b58256075",
+      "size": 132122
+    },
+    {
+      "slug": "wasm-yaml",
+      "name": "YAML Parser (WASM)",
+      "description": "Parse and convert YAML to JSON and back",
+      "path": "/wasm/yaml/f32d3da4e36781cb5738ee1be8e98417c0ccc6e4b104bb6402b030cccaa49d06.wasm",
+      "sha256": "f32d3da4e36781cb5738ee1be8e98417c0ccc6e4b104bb6402b030cccaa49d06",
+      "size": 337105
+    }
+  ]
+}
